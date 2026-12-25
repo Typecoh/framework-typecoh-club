@@ -1,0 +1,8 @@
+# SIT 环境：Nacos 命名空间
+spring:
+  cloud:
+    nacos:
+      config:
+        namespace: ee5b9ff5-0cdc-431d-86b9-2dcdb724af01
+      discovery:
+        namespace: ee5b9ff5-0cdc-431d-86b9-2dcdb724af01

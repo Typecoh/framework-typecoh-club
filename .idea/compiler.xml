@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="typecoh-gateway" />
+        <module name="typecoh-club-message-infrastructure" />
+        <module name="typecoh-club-user-apiserver" />
+        <module name="typecoh-club-message-bizservice" />
+        <module name="typecoh-club-message-api" />
+        <module name="typecoh-club-message-apiserver" />
+        <module name="typecoh-club-user-api" />
+        <module name="typecoh-club-user-infrastructure" />
+        <module name="typecoh-club-user-bizservice" />
+      </profile>
+    </annotationProcessing>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="typecoh-club-message-api" options="-parameters" />
+      <module name="typecoh-club-message-apiserver" options="-parameters" />
+      <module name="typecoh-club-message-bizservice" options="-parameters" />
+      <module name="typecoh-club-message-infrastructure" options="-parameters" />
+      <module name="typecoh-club-user-api" options="-parameters" />
+      <module name="typecoh-club-user-apiserver" options="-parameters" />
+      <module name="typecoh-club-user-bizservice" options="-parameters" />
+      <module name="typecoh-club-user-infrastructure" options="-parameters" />
+      <module name="typecoh-gateway" options="-parameters" />
+    </option>
+  </component>
+</project>

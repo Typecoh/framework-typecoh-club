@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: typecoh-club-message
+  # 环境开关：改这里或启动时 -DENV=sit，加载对应的 bootstrap-{env}.yml
+  profiles:
+    active: sit
+  cloud:
+    nacos:
+      config:
+        server-addr: ${NACOS_ADDR:127.0.0.1:8848}
+        group: DEFAULT_GROUP
+        name: typecoh-club-message.yaml
+        file-extension: yaml
+        refresh-enabled: true
+      discovery:
+        server-addr: ${NACOS_ADDR:127.0.0.1:8848}

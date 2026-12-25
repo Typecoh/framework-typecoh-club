@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: typecoh-club-gateway
+  profiles:
+    active: sit
+  cloud:
+    nacos:
+      config:
+        server-addr: ${NACOS_ADDR:127.0.0.1:8848}
+        group: DEFAULT_GROUP
+        name: typecoh-club-gateway.yaml
+        file-extension: yaml
+        refresh-enabled: true
+      discovery:
+        server-addr: ${NACOS_ADDR:127.0.0.1:8848}

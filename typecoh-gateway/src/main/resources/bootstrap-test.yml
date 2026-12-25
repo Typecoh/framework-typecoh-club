@@ -1,0 +1,8 @@
+# TEST 环境：Nacos 命名空间
+spring:
+  cloud:
+    nacos:
+      config:
+        namespace: 68049f10-fabf-47b3-855f-0a7199969b22
+      discovery:
+        namespace: 68049f10-fabf-47b3-855f-0a7199969b22

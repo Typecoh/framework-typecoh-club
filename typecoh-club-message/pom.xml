@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>com.typecoh</groupId>
+        <artifactId>typecoh-parent</artifactId>
+        <version>1.0-SNAPSHOT</version>
+        <relativePath>../typecoh-parent/pom.xml</relativePath>
+    </parent>
+
+    <artifactId>typecoh-club-message</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+    <packaging>pom</packaging>
+    <name>typecoh-club-message</name>
+    <description>消息发送服务：短信、验证码、飞书消息等统一发送能力</description>
+
+    <modules>
+        <module>typecoh-club-message-api</module>
+        <module>typecoh-club-message-infrastructure</module>
+        <module>typecoh-club-message-bizservice</module>
+        <module>typecoh-club-message-apiserver</module>
+    </modules>
+
+    <properties>
+        <java.version>17</java.version>
+        <maven.compiler.source>17</maven.compiler.source>
+        <maven.compiler.target>17</maven.compiler.target>
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+        <typecoh-framework.version>1.0.0-SNAPSHOT</typecoh-framework.version>
+    </properties>
+
+    <dependencyManagement>
+        <dependencies>
+            <!-- 本模块内部 -->
+            <dependency>
+                <groupId>com.typecoh</groupId>
+                <artifactId>typecoh-club-message-api</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.typecoh</groupId>
+                <artifactId>typecoh-club-message-infrastructure</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.typecoh</groupId>
+                <artifactId>typecoh-club-message-bizservice</artifactId>
+                <version>${project.version}</version>
+            </dependency>
+
+            <!-- 框架公共模块 -->
+            <dependency>
+                <groupId>com.typecoh</groupId>
+                <artifactId>typecoh-model</artifactId>
+                <version>${typecoh-framework.version}</version>
+            </dependency>
+            <dependency>
+                <groupId>com.typecoh</groupId>
+                <artifactId>typecoh-common</artifactId>
+                <version>${typecoh-framework.version}</version>
+            </dependency>
+        </dependencies>
+    </dependencyManagement>
+</project>

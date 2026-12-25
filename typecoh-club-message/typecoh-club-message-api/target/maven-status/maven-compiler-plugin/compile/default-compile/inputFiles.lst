@@ -1,0 +1,6 @@
+/Users/typecoh/Documents/java/project/framework-typecoh-club/typecoh-club-message/typecoh-club-message-api/src/main/java/com/typecoh/message/dto/req/sms/SmsSendReqDTO.java
+/Users/typecoh/Documents/java/project/framework-typecoh-club/typecoh-club-message/typecoh-club-message-api/src/main/java/com/typecoh/message/api/MessageApi.java
+/Users/typecoh/Documents/java/project/framework-typecoh-club/typecoh-club-message/typecoh-club-message-api/src/main/java/com/typecoh/message/feign/fallback/MessageClientFallbackFactory.java
+/Users/typecoh/Documents/java/project/framework-typecoh-club/typecoh-club-message/typecoh-club-message-api/src/main/java/com/typecoh/message/dto/req/sms/VerifyCodeSendReqDTO.java
+/Users/typecoh/Documents/java/project/framework-typecoh-club/typecoh-club-message/typecoh-club-message-api/src/main/java/com/typecoh/message/dto/req/feishu/FeishuMessageSendReqDTO.java
+/Users/typecoh/Documents/java/project/framework-typecoh-club/typecoh-club-message/typecoh-club-message-api/src/main/java/com/typecoh/message/feign/client/MessageClient.java

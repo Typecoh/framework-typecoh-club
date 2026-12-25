@@ -1,0 +1,7 @@
+com/typecoh/user/config/Knife4jConfig.class
+com/typecoh/user/config/WebMvcConfig.class
+com/typecoh/user/rest/api/UserController.class
+com/typecoh/user/config/JwtConfig.class
+com/typecoh/user/rest/api/FallbackController.class
+com/typecoh/user/TypecohUserApplication.class
+com/typecoh/user/config/MybatisConfig.class

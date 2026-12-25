@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.typecoh.user.infrastructure.persistence.mapper.UserPoMapper">
+    <resultMap id="BaseResultMap" type="com.typecoh.user.infrastructure.persistence.po.UserPo">
+        <id column="id" property="id"/>
+        <result column="create_user_no" property="createUserNo"/>
+        <result column="create_user_nickname" property="createUserNickname"/>
+        <result column="create_employee_number" property="createEmployeeNumber"/>
+        <result column="create_employee_name" property="createEmployeeName"/>
+        <result column="create_time" property="createTime"/>
+        <result column="modify_user_no" property="modifyUserNo"/>
+        <result column="modify_user_nickname" property="modifyUserNickname"/>
+        <result column="modify_employee_number" property="modifyEmployeeNumber"/>
+        <result column="modify_employee_name" property="modifyEmployeeName"/>
+        <result column="modify_time" property="modifyTime"/>
+        <result column="version" property="version"/>
+        <result column="deleted" property="deleted"/>
+        <result column="user_no" property="userNo"/>
+        <result column="phone" property="phone"/>
+        <result column="email" property="email"/>
+        <result column="password" property="password"/>
+        <result column="nickname" property="nickname"/>
+        <result column="avatar_fid" property="avatarFid"/>
+        <result column="bio" property="bio"/>
+        <result column="status" property="status"
+                typeHandler="com.typecoh.user.handler.UserStatusEnumTypeHandler"/>
+        <result column="last_login_time" property="lastLoginTime"/>
+    </resultMap>
+</mapper>

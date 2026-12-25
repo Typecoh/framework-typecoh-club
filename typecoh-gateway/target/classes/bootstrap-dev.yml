@@ -1,0 +1,8 @@
+# DEV 环境：Nacos 命名空间
+spring:
+  cloud:
+    nacos:
+      config:
+        namespace: 6dedae0c-b6f9-4f40-84cc-a221b5033d5a
+      discovery:
+        namespace: 6dedae0c-b6f9-4f40-84cc-a221b5033d5a
